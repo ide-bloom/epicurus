@@ -39,7 +39,7 @@ tracing = "0.1.44"
 tracing-appender = "0.2.5"
 tracing-subscriber = { version = "0.3.23", features = ["env-filter"] }
 tray-icon = "0.26.1"
-windows = "0.62.2"
+windows = "0.101.0"
 windows-service = "0.8.1"
 
 [workspace.lints.rust]
